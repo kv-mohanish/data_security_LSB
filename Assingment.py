@@ -106,7 +106,7 @@ def decode_image(img):
 
 # --- Streamlit App Layout ---
 
-st.title("🤫 LSB Image Steganography Tool")
+st.title(" LSB Image Steganography Tool")
 st.markdown("Encrypt a message into an image or decrypt a message from an image using the Least Significant Bit (LSB) method.")
 
 # Select mode: Encrypt or Decrypt
